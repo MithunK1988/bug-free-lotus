@@ -9,4 +9,4 @@ feedback:
   comments: true
 ---
 
-Image below. ![v31-img](../../assets/Images/v31-img.png){dataalign="center" datadisplay="inline"}
+Image below. ![v31-img](../../assets/Word-Documents/v31-img.png){dataalign="center" datadisplay="inline"}
