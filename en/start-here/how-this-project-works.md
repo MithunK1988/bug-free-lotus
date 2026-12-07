@@ -21,7 +21,7 @@ display:
 
 | Piece | What it is |
 | :--- | :--- |
-| A Markdown file rwar | One procedure, manual section or page |
+| A Markdown file rwartest | One procedure, manual section or page |
 | A folder | A category |
 | `d360.json` | The manifest — what order readers see things in |
 | `.document360/` | Variables, tags, labels and snippets, as files |
